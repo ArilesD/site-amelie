@@ -8,11 +8,27 @@ Projet universitaire réalisé en équipe. L’application permet de consulter d
 
 **Outils :** Python, Flask, SQLite, pandas et Matplotlib.
 
-## Aperçu du projet
+## Aperçus du projet
 
-![Comparaison des montants des prescriptions par région en 2023 et 2022.](docs/presentation.gif)
+Les vues ci-dessous utilisent la base complète du projet.
 
-L’aperçu utilise la base complète du projet.
+### Comparer les prescriptions entre régions
+
+Afficher les montants des prescriptions pour une année. Ici, le graphique présente les totaux régionaux de 2023 pour l’ensemble des médecins, tous postes de prescription confondus. Dans l’application, choisir **2022** ou **2023** permet de comparer les deux années.
+
+![Montants des prescriptions par région en 2023, en millions d’euros.](docs/prescriptions-regions-2023.png)
+
+### Consulter les professions de santé d’une région
+
+Choisir une région sur la carte, puis cocher les professions à afficher. Cet exemple présente les effectifs de trois professions en Île-de-France en 2023, selon leur mode d’exercice libéral.
+
+![Sélection de professions de santé et tableau de leurs effectifs en Île-de-France en 2023.](docs/professions-region.jpg)
+
+### Rechercher dans les prescriptions
+
+Rechercher un mot dans l’aperçu de 200 lignes au maximum et trier les résultats par année. Ici, la recherche **Tarn** conserve les lignes du Tarn et du Tarn-et-Garonne présentes dans cet aperçu.
+
+![Aperçu des prescriptions filtré sur le mot Tarn, avec les montants moyens et les postes de prescription.](docs/recherche-prescriptions.jpg)
 
 ## Télécharger et lancer
 
