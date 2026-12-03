@@ -8,6 +8,8 @@ Projet universitaire réalisé en équipe. L’application permet de consulter d
 
 **Outils :** Python, Flask, SQLite, pandas et Matplotlib.
 
+[Présentation du projet dans mon portfolio](https://ariles.pages.dev/#fiche-ameli)
+
 ## Aperçus du projet
 
 Les vues ci-dessous utilisent la base complète du projet.
